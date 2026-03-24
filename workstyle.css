@@ -1,0 +1,320 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    border: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.image img{
+    height: 50px;
+}
+
+.image{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+.header{
+    color: black;
+}
+.link a{
+    margin-left: 5px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: black;
+}
+.but{
+    background-color: darkturquoise;
+    text-decoration: none;
+    padding-right: 5px;
+    padding-left: 5px;
+    color: white;
+    border-radius: 20px;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    border: none;
+}
+
+.hero {
+  display: flex;
+  justify-content: center; /* Centre horizontalement */
+  align-items: center;     /* Centre verticalement */
+  text-align: center;      /* Aligne les lignes de texte entre elles */
+  min-height: 30px;       /* Donne une hauteur à ta section */
+  margin: 30px;
+  color: mediumturquoise;
+  font-size: 30px;
+}
+
+.highlight {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column-reverse;
+  color: black;
+}
+.description{
+    font-size: 20px; 
+    color: grey;
+    text-align: center;
+    max-width: 500px;
+    margin: 20px auto;
+    line-height: 1.5;
+}
+
+.button{
+    display: inline-flex;
+     padding: 12px 30px;
+    border-radius: 50px;     /* Boutons arrondis */
+    text-decoration: none;    /* Enlève le souligné du lien */
+    font-weight: 600;
+    font-family: sans-serif;
+    transition: 0.3s ease;   /* Animation douce au survol */
+    background-color: darkturquoise;
+    color: white;
+    border: none;
+}
+
+.services{
+display: inline-block;
+border: 2px solid;
+color: darkturquoise;
+padding: 12px 30px;
+border-radius: 40px;
+font-weight: bold;
+}
+
+.h2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 40px;
+    margin: 100px;
+}
+.i{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    font-size: 25px;
+    color: mediumturquoise;
+    gap: 5px;
+    margin-right: 20px;
+    padding-left: 100px;
+    
+}
+.black{
+    display: flex;
+    font-size: 22px;
+    color: black;
+}
+.text-vision{
+    font-size: 16px;
+    color: rgb(128, 128, 128);
+    padding-top: -20px;
+    line-height: 18px;
+    margin-top: 10px;
+    padding-left: 100px;
+}
+.div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.process {
+    display: flex;
+    justify-content: space-around;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 15px;
+    gap: 0px;
+}
+.style{
+    color: mediumturquoise;
+    font-size: 35px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    height: 20px;
+}
+.image-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     max-width: 7000px;    /* Contrôle la taille de l'image */
+  height: 150vh;
+  margin-left: 100px;
+  margin-right: 50px;
+  padding-left: 100px;
+  padding-right: 50px;
+}
+.services-title {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center; 
+}
+
+.h2-style {
+    text-align: center;
+    font-size: 2.5rem;
+    color: black;
+    margin-bottom: 15px;
+    position: relative;
+    font-weight: 700;
+}
+
+.ligne-description {
+    font-size: 1.1rem;
+    color: gray;
+    line-height: 1.3;
+    max-width: 600px;
+    margin: 0 auto; 
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+     gap: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 20px;
+    
+
+}
+.container-div{
+    padding: 10px;
+     box-shadow: 4px 10px 7px gray;
+    border-radius: 15px;
+}
+.container p{
+    font-size: 20px;
+    color: grey;
+    line-height: 1.6;
+}
+.icone{
+    font-size: 40px;
+    color: mediumturquoise;
+}
+.container a{
+    color: mediumturquoise;
+    text-decoration: none;
+}
+
+.box{
+    position: relative;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    text-align: left; 
+    padding-bottom: 20p;
+}
+
+
+    .box img {
+    width: 100%; 
+    height: 200px;  
+    object-fit: cover; 
+    border-radius: 10px; 
+}
+
+.portfolio-container{
+    text-align: center;
+    padding: 80px 10%;
+    margin: auto;
+}
+.portfolio h2{
+font-size: 50px;
+counter-reset: black;
+margin-bottom: 10px;
+}
+.text{
+    color: grey;
+    max-width: 550px;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.portfolio-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+     max-width: 1200px; 
+    margin: 50px auto;    
+    padding: 20px;
+}
+.portfolio span{
+     position: absolute;
+    top: 15px;         
+    right: 15px;        
+    background-color: mediumturquoise;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8;
+}
+.portfolio a{
+    color:mediumturquoise ;
+    text-decoration: none;
+    font-size: 20px;
+}
+.portfolio p{min-height: 80px; /* Force le paragraphe à prendre la place de 4 lignes */
+    padding: 0 20px;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+ .center-btn{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    height: 100px;
+}
+.btt{
+    padding: 12px 30px;
+    border: 2px solid;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    color: mediumturquoise;
+}
+.cta{
+    background-color: mediumturquoise;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    margin-top: auto;
+}
+.cta h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.cta p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.btn-primary{
+background-color: white;
+color: mediumturquoise;
+padding: 12px 25px;
+border-radius: 30px;
+text-decoration: none;
+line-height: 20px;
+margin-bottom: 20px;
+}
+.btn-secondre{
+    border: 2px solid white;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 30px;
+}
